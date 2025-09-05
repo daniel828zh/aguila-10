@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>El Pollo Mágico</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Trebuchet MS', sans-serif;
+      background: linear-gradient(135deg, #ffb347, #ffcc33, #ff5733);
+      color: #fff;
+    }
+    header {
+      text-align: center;
+      padding: 40px 20px;
+      background: rgba(0,0,0,0.6);
+      border-bottom: 5px solid #fff;
+    }
+    header h1 {
+      font-size: 3em;
+      margin: 0;
+      color: #ffeb3b;
+      text-shadow: 3px 3px 5px #000;
+    }
+    header p {
+      font-size: 1.3em;
+      color: #ffe;
+    }
+    .galeria {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+      padding: 30px;
+    }
+    .galeria img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 20px;
+      box-shadow: 0px 4px 15px rgba(0,0,0,0.5);
+      transition: transform 0.4s ease, filter 0.4s ease;
+    }
+    .galeria img:hover {
+      transform: scale(1.1) rotate(-2deg);
+      filter: brightness(1.2);
+    }
+    .mensaje-final {
+      text-align: center;
+      padding: 50px 20px;
+      background: rgba(0,0,0,0.7);
+      border-top: 5px solid #fff;
+      position: relative;
+    }
+    .mensaje-final h2 {
+      font-size: 2.5em;
+      color: #ffeb3b;
+      margin-bottom: 20px;
+    }
+    .mensaje-final p {
+      font-size: 1.3em;
+      margin: 10px 0;
+    }
+    .pollo-emoji {
+      font-size: 5em;
+      animation: saltar 1s infinite alternate;
+    }
+    @keyframes saltar {
+      from { transform: translateY(0); }
+      to { transform: translateY(-20px); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🍗 El Pollo Mágico 🍗</h1>
+    <p>Donde cada mordisco es una fiesta de sabor</p>
+  </header>
+
+  <section class="galeria">
+    <img src="https://tse4.mm.bing.net/th/id/OIP.cuXitX7aZbl4b-leUXjtCwHaD4?r=0&cb=ucfimgc2&w=1024&h=536&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Pollo frito dorado">
+    <img src="https://recipessport.com/wp-content/uploads/2024/03/bloomin-fried-chicken-recipe-2-1024x683.jpg" alt="Pollo frito crujiente">
+    <img src="https://www.paulinacocina.net/wp-content/uploads/2023/05/receta-pollo-frito-crujiente.jpg" alt="Receta pollo frito">
+  </section>
+
+  <div class="mensaje-final">
+    <div class="pollo-emoji">🍳🐔🔥</div>
+    <h2>El Pollo También Inspira</h2>
+    <p>✨ Un pollo crujiente siempre alegra el día.</p>
+    <p>💛 La vida es mejor con un poco de pollo y mucho amor.</p>
+    <p>🌟 El pollo frito es felicidad en forma de sabor.</p>
+  </div>
+</body>
+</html>
